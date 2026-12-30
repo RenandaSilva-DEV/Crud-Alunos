@@ -2,13 +2,13 @@
 
 Projeto desenvolvido com PHP, MySQL e CSS.
 
-##Funcionalidades
+## Funcionalidades
 - Cadastrar alunos
 - Editar alunos
 - Excluir alunos
 - Listar alunos
 
-##Tecnologias utilizadas
+## Tecnologias utilizadas
 - PHP
 - MySQL
 - HTML
